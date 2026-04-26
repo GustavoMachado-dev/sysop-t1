@@ -1,0 +1,15 @@
+# TP1 — Sistemas Operacionais — PUCRS
+# Simulador EDF com linguagem assembly hipotética
+#
+# Instalação:
+#   pip install -r requirements.txt
+#
+# O núcleo do simulador (src/) usa APENAS stdlib do Python 3.8+.
+# As dependências abaixo são necessárias apenas para os notebooks.
+
+# Notebooks Jupyter
+notebook>=6.5
+ipykernel>=6.0
+
+# Visualização (diagramas de Gantt nos notebooks)
+matplotlib>=3.5

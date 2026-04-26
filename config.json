@@ -1,0 +1,26 @@
+{
+  "max_time": 60,
+  "tasks": [
+    {
+      "name": "T1",
+      "file": "programs/prog1.asm",
+      "arrival_time": 0,
+      "period": 20,
+      "computation_time": 6
+    },
+    {
+      "name": "T2",
+      "file": "programs/prog2.asm",
+      "arrival_time": 2,
+      "period": 15,
+      "computation_time": 5
+    },
+    {
+      "name": "T3",
+      "file": "programs/prog3.asm",
+      "arrival_time": 0,
+      "period": 25,
+      "computation_time": 4
+    }
+  ]
+}
